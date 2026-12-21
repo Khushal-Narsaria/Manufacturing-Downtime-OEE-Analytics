@@ -1,4 +1,8 @@
-# Manufacturing Downtime & OEE Analytics
+# Manufacturing downtime and equipment effectiveness
+
+[**Inspect the dashboard ↗**](https://khushal-narsaria.github.io/manufacturing.html) · [Run it](#run-it) · [Method](#method) · [Portfolio](https://khushal-narsaria.github.io/)
+
+Find the components responsible for the most lost production time, then compare the downtime chart with the inspection priorities. The demo uses a sample fleet of 100 machines.
 
 ![tests](https://github.com/Khushal-Narsaria/Manufacturing-Downtime-OEE-Analytics/actions/workflows/ci.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.12-blue)
@@ -7,8 +11,6 @@
 ![powerbi](https://img.shields.io/badge/Power_BI-dashboard-f2c811)
 
 **Business problem:** why are machines losing productive time, and which failures cause the most downtime?
-
-**Live dashboard:** https://khushal-narsaria.github.io/Manufacturing-Downtime-OEE-Analytics/
 
 ![OEE overview](docs/img/oee.png)
 
@@ -118,7 +120,7 @@ The strongest inputs are the days since each component was replaced, then speed 
 | Defect rate | Scrap share of output |
 | Mean time between failures | Reliability |
 
-The [live dashboard](https://khushal-narsaria.github.io/Manufacturing-Downtime-OEE-Analytics/) has six pages: OEE and recommendations, downtime Pareto, reliability and patterns, the risk forecast and inspection list, statistics, and data checks with assumptions.
+The [live dashboard](https://khushal-narsaria.github.io/manufacturing.html) has six pages: OEE and recommendations, downtime Pareto, reliability and patterns, the risk forecast and inspection list, statistics, and data checks with assumptions.
 
 ### Power BI report
 
