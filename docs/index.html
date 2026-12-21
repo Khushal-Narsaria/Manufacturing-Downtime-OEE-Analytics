@@ -37,12 +37,29 @@
   canvas { max-height:300px; }
   footer { color:var(--muted); font-size:12.5px; text-align:center; margin-top:26px; line-height:1.6; }
   @media (max-width:520px){ .grid { grid-template-columns:1fr; } header h1{font-size:19px;} }
+
+
+:root{--bg:#eef2f4;--ink:#152532;--accent:#00685e;--line:#d5dfe4}
+header{background:#152b36;border-top:5px solid #e7af52;padding:26px max(16px,calc((100% - 1148px)/2))}
+header h1{font-size:clamp(25px,3vw,36px);letter-spacing:-.035em}
+header p{color:#cad8df}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;padding:5px;background:var(--card);border-radius:8px;border:1px solid var(--line)}
+.tabs button{border-radius:5px;border:none;font-size:13px;padding:11px 13px;flex-grow:1}
+.tabs button.on{background:#163848;color:white}
+.kpi,.card{border-radius:8px;box-shadow:0 2px 3px #152b3605;min-width:0}
+.kpi{font-variant-numeric:tabular-nums}
+.recs{display:grid;gap:10px;line-height:1.5}
+.recs li::marker{font-weight:bold;color:var(--accent)}
+.insight{border-left:3px solid var(--accent);padding:12px;background:#f1f7f7}
+tbody tr:hover{background:#edf8f6}
+@media(max-width:550px){.tabs{display:grid;grid-template-columns:1fr 1fr}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.tabs button{padding:10px 4px}}
+
 </style>
 </head>
 <body>
 <header>
-  <h1>Manufacturing Downtime &amp; OEE Analytics</h1>
-  <p>Why are machines losing productive time, and which failures cause the most downtime? 100 machines, 876,100 machine-hours of sensor data, 761 breakdowns and 3,919 error alarms in 2015.</p>
+  <h1>Production efficiency and downtime</h1>
+  <p>2015 operating report &nbsp;·&nbsp; 100 machines &nbsp;·&nbsp; 876,100 machine-hours &nbsp;·&nbsp; 761 breakdowns &nbsp;·&nbsp; 3,919 alarms</p>
 </header>
 <main>
   <div class="kpis" id="kpis"></div>
